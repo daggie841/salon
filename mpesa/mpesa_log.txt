@@ -1,0 +1,291 @@
+STK SENT | booking_id: 63 | phone: 254768466612 | checkout_id: ws_CO_26022026122539776768466612
+STK SENT | booking_id: 63 | phone: 254768466612 | checkout_id: ws_CO_26022026124206282768466612
+STK SENT | booking_id: 64 | phone: 254768466612 | checkout_id: ws_CO_26022026124310498768466612
+[2026-02-26 11:17:33] [INFO] [REQUEST_RECEIVED]
+  IP         : ::1
+  User-Agent : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36
+  booking_id            : 70
+  country_code          : NOT_SET
+  mpesa_no              : 768466612
+  request_method        : POST
+----------------------------------------------------------------------
+[2026-02-26 11:17:33] [INFO] [BOOKING_FETCHED]
+  IP         : ::1
+  User-Agent : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36
+  booking_id            : 70
+  price                 : 2.00
+  deposit               : 1
+----------------------------------------------------------------------
+[2026-02-26 11:17:33] [INFO] [PHONE_VALIDATED]
+  IP         : ::1
+  User-Agent : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36
+  phone                 : 254768466612
+  booking_id            : 70
+----------------------------------------------------------------------
+[2026-02-26 11:17:34] [INFO] [ACCESS_TOKEN_OBTAINED]
+  IP         : ::1
+  User-Agent : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36
+  token_type            : N/A
+  expires_in            : 3599
+  booking_id            : 70
+----------------------------------------------------------------------
+[2026-02-26 11:17:34] [INFO] [STK_PUSH_INITIATED]
+  IP         : ::1
+  User-Agent : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36
+  booking_id            : 70
+  phone                 : 254768466612
+  amount                : 1
+  timestamp             : 20260226111734
+  account_reference     : SalonBooking_70
+  transaction_type      : CustomerPayBillOnline
+  shortcode             : 174379
+  callback_url          : https://webgraphics.gt.tc/mpesa/mpesa_callback.php
+----------------------------------------------------------------------
+[2026-02-26 11:17:35] [INFO] [STK_PUSH_RAW_RESPONSE]
+  IP         : ::1
+  User-Agent : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36
+  booking_id            : 70
+  raw_response          : {
+            "MerchantRequestID":"a09d-40ff-a1fe-3732a7c58a8233398",
+            "CheckoutRequestID":"ws_CO_26022026131737223768466612",
+            "ResponseCode": "0",
+            "ResponseDescription":"Success. Request accepted for processing",
+            "CustomerMessage":"Success. Request accepted for processing"
+        }
+        
+----------------------------------------------------------------------
+[2026-02-26 11:17:35] [SUCCESS] [STK_PUSH_ACCEPTED]
+  IP         : ::1
+  User-Agent : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36
+  booking_id            : 70
+  checkout_request_id   : ws_CO_26022026131737223768466612
+  merchant_request_id   : a09d-40ff-a1fe-3732a7c58a8233398
+  response_code         : 0
+  response_description  : Success. Request accepted for processing
+  customer_message      : Success. Request accepted for processing
+  phone                 : 254768466612
+  amount                : 1
+----------------------------------------------------------------------
+[2026-02-26 11:17:35] [INFO] [DB_STATUS_UPDATED]
+  IP         : ::1
+  User-Agent : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36
+  booking_id            : 70
+  checkout_request_id   : ws_CO_26022026131737223768466612
+  payment_status        : pending
+----------------------------------------------------------------------
+[2026-02-26 11:51:11] [INFO] [REQUEST_RECEIVED]
+  IP         : ::1
+  User-Agent : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36
+  booking_id            : 71
+  country_code          : NOT_SET
+  mpesa_no              : 768466612
+  request_method        : POST
+----------------------------------------------------------------------
+[2026-02-26 11:51:11] [INFO] [BOOKING_FETCHED]
+  IP         : ::1
+  User-Agent : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36
+  booking_id            : 71
+  price                 : 2.00
+  deposit               : 1
+----------------------------------------------------------------------
+[2026-02-26 11:51:11] [INFO] [PHONE_VALIDATED]
+  IP         : ::1
+  User-Agent : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36
+  phone                 : 254768466612
+  booking_id            : 71
+----------------------------------------------------------------------
+[2026-02-26 11:51:12] [INFO] [ACCESS_TOKEN_OBTAINED]
+  IP         : ::1
+  User-Agent : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36
+  token_type            : N/A
+  expires_in            : 3599
+  booking_id            : 71
+----------------------------------------------------------------------
+[2026-02-26 11:51:12] [INFO] [STK_PUSH_INITIATED]
+  IP         : ::1
+  User-Agent : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36
+  booking_id            : 71
+  phone                 : 254768466612
+  amount                : 1
+  timestamp             : 20260226115112
+  account_reference     : SalonBooking_71
+  transaction_type      : CustomerPayBillOnline
+  shortcode             : 174379
+  callback_url          : https://webgraphics.gt.tc/mpesa/mpesa_callback.php
+----------------------------------------------------------------------
+[2026-02-26 11:51:13] [INFO] [STK_PUSH_RAW_RESPONSE]
+  IP         : ::1
+  User-Agent : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36
+  booking_id            : 71
+  raw_response          : {
+            "MerchantRequestID":"328c-40b2-af11-4b322b450f565273",
+            "CheckoutRequestID":"ws_CO_26022026135115483768466612",
+            "ResponseCode": "0",
+            "ResponseDescription":"Success. Request accepted for processing",
+            "CustomerMessage":"Success. Request accepted for processing"
+        }
+        
+----------------------------------------------------------------------
+[2026-02-26 11:51:13] [SUCCESS] [STK_PUSH_ACCEPTED]
+  IP         : ::1
+  User-Agent : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36
+  booking_id            : 71
+  checkout_request_id   : ws_CO_26022026135115483768466612
+  merchant_request_id   : 328c-40b2-af11-4b322b450f565273
+  response_code         : 0
+  response_description  : Success. Request accepted for processing
+  customer_message      : Success. Request accepted for processing
+  phone                 : 254768466612
+  amount                : 1
+----------------------------------------------------------------------
+[2026-02-26 11:51:13] [INFO] [DB_STATUS_UPDATED]
+  IP         : ::1
+  User-Agent : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36
+  booking_id            : 71
+  checkout_request_id   : ws_CO_26022026135115483768466612
+  payment_status        : pending
+----------------------------------------------------------------------
+[2026-02-26 11:52:00] [INFO] [REQUEST_RECEIVED]
+  IP         : ::1
+  User-Agent : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36
+  booking_id            : 72
+  country_code          : NOT_SET
+  mpesa_no              : 768466612
+  request_method        : POST
+----------------------------------------------------------------------
+[2026-02-26 11:52:00] [INFO] [BOOKING_FETCHED]
+  IP         : ::1
+  User-Agent : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36
+  booking_id            : 72
+  price                 : 2.00
+  deposit               : 1
+----------------------------------------------------------------------
+[2026-02-26 11:52:00] [INFO] [PHONE_VALIDATED]
+  IP         : ::1
+  User-Agent : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36
+  phone                 : 254768466612
+  booking_id            : 72
+----------------------------------------------------------------------
+[2026-02-26 11:52:01] [INFO] [ACCESS_TOKEN_OBTAINED]
+  IP         : ::1
+  User-Agent : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36
+  token_type            : N/A
+  expires_in            : 3599
+  booking_id            : 72
+----------------------------------------------------------------------
+[2026-02-26 11:52:01] [INFO] [STK_PUSH_INITIATED]
+  IP         : ::1
+  User-Agent : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36
+  booking_id            : 72
+  phone                 : 254768466612
+  amount                : 1
+  timestamp             : 20260226115201
+  account_reference     : SalonBooking_72
+  transaction_type      : CustomerPayBillOnline
+  shortcode             : 174379
+  callback_url          : https://webgraphics.gt.tc/mpesa/mpesa_callback.php
+----------------------------------------------------------------------
+[2026-02-26 11:52:02] [INFO] [STK_PUSH_RAW_RESPONSE]
+  IP         : ::1
+  User-Agent : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36
+  booking_id            : 72
+  raw_response          : {
+            "MerchantRequestID":"a260-4f92-81ff-d3b0ce0ca6a220282",
+            "CheckoutRequestID":"ws_CO_26022026135204185768466612",
+            "ResponseCode": "0",
+            "ResponseDescription":"Success. Request accepted for processing",
+            "CustomerMessage":"Success. Request accepted for processing"
+        }
+        
+----------------------------------------------------------------------
+[2026-02-26 11:52:02] [SUCCESS] [STK_PUSH_ACCEPTED]
+  IP         : ::1
+  User-Agent : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36
+  booking_id            : 72
+  checkout_request_id   : ws_CO_26022026135204185768466612
+  merchant_request_id   : a260-4f92-81ff-d3b0ce0ca6a220282
+  response_code         : 0
+  response_description  : Success. Request accepted for processing
+  customer_message      : Success. Request accepted for processing
+  phone                 : 254768466612
+  amount                : 1
+----------------------------------------------------------------------
+[2026-02-26 11:52:02] [INFO] [DB_STATUS_UPDATED]
+  IP         : ::1
+  User-Agent : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36
+  booking_id            : 72
+  checkout_request_id   : ws_CO_26022026135204185768466612
+  payment_status        : pending
+----------------------------------------------------------------------
+[2026-02-26 11:59:34] [INFO] [REQUEST_RECEIVED]
+  IP         : ::1
+  User-Agent : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36
+  booking_id            : 73
+  country_code          : NOT_SET
+  mpesa_no              : 768466612
+  request_method        : POST
+----------------------------------------------------------------------
+[2026-02-26 11:59:34] [INFO] [BOOKING_FETCHED]
+  IP         : ::1
+  User-Agent : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36
+  booking_id            : 73
+  price                 : 1000.00
+  deposit               : 500
+----------------------------------------------------------------------
+[2026-02-26 11:59:34] [INFO] [PHONE_VALIDATED]
+  IP         : ::1
+  User-Agent : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36
+  phone                 : 254768466612
+  booking_id            : 73
+----------------------------------------------------------------------
+[2026-02-26 11:59:35] [INFO] [ACCESS_TOKEN_OBTAINED]
+  IP         : ::1
+  User-Agent : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36
+  token_type            : N/A
+  expires_in            : 3599
+  booking_id            : 73
+----------------------------------------------------------------------
+[2026-02-26 11:59:35] [INFO] [STK_PUSH_INITIATED]
+  IP         : ::1
+  User-Agent : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36
+  booking_id            : 73
+  phone                 : 254768466612
+  amount                : 500
+  timestamp             : 20260226115935
+  account_reference     : SalonBooking_73
+  transaction_type      : CustomerPayBillOnline
+  shortcode             : 174379
+  callback_url          : https://webgraphics.gt.tc/mpesa/mpesa_callback.php
+----------------------------------------------------------------------
+[2026-02-26 11:59:36] [INFO] [STK_PUSH_RAW_RESPONSE]
+  IP         : ::1
+  User-Agent : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36
+  booking_id            : 73
+  raw_response          : {
+            "MerchantRequestID":"a260-4f92-81ff-d3b0ce0ca6a220322",
+            "CheckoutRequestID":"ws_CO_26022026135938190768466612",
+            "ResponseCode": "0",
+            "ResponseDescription":"Success. Request accepted for processing",
+            "CustomerMessage":"Success. Request accepted for processing"
+        }
+        
+----------------------------------------------------------------------
+[2026-02-26 11:59:36] [SUCCESS] [STK_PUSH_ACCEPTED]
+  IP         : ::1
+  User-Agent : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36
+  booking_id            : 73
+  checkout_request_id   : ws_CO_26022026135938190768466612
+  merchant_request_id   : a260-4f92-81ff-d3b0ce0ca6a220322
+  response_code         : 0
+  response_description  : Success. Request accepted for processing
+  customer_message      : Success. Request accepted for processing
+  phone                 : 254768466612
+  amount                : 500
+----------------------------------------------------------------------
+[2026-02-26 11:59:36] [INFO] [DB_STATUS_UPDATED]
+  IP         : ::1
+  User-Agent : Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36
+  booking_id            : 73
+  checkout_request_id   : ws_CO_26022026135938190768466612
+  payment_status        : pending
+----------------------------------------------------------------------
